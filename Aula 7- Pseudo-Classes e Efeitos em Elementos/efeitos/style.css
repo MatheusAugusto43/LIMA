@@ -1,0 +1,78 @@
+button {
+    background-color: blue;
+    color: snow;
+    transition: background 1s ease;
+    /*Duração e efeito*/
+    border: none;
+}
+
+button:hover {
+    background-color: crimson;
+    cursor: pointer;
+    transform: scale(1.2);
+}
+
+@keyframes piscar {
+    0% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0;
+    }
+
+    100% {
+        opacity: 1;
+    }
+}
+
+.Inicial {
+    animation: piscar 2s infinite;
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    text-align: center;
+    color: ghostwhite;
+}
+
+img {
+    height: 150px;
+    width: 150px;
+    opacity: 0.7;
+    border-radius: 50%;
+}
+
+@keyframes rotação {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+img:hover {
+    animation: rotação 0.5s linear infinite;
+    /*    transform: rotate(360deg);
+    transition: transform 3s;
+*/
+}
+
+.Inicial:hover {
+    transform: translate(50px, 20px);
+}
+
+#Degrade1 {
+    background: linear-gradient(to right, crimson, gold);
+    height: 20px;
+    width: 100%;
+    border-radius: 10px;
+}
+
+#Degrade2 {
+    background: radial-gradient(circle, blue, snow);
+    height: 20px;
+    width: 100%;
+    border-radius: 10px;
+}
